@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://gasto-seven.vercel.app/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gasto-seven.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gasto-seven.vercel.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gasto-seven.vercel.app/es/"/>
+  </url>
+  <url>
+    <loc>https://gasto-seven.vercel.app/en/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gasto-seven.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gasto-seven.vercel.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gasto-seven.vercel.app/es/"/>
+  </url>
+  <url>
+    <loc>https://gasto-seven.vercel.app/es/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gasto-seven.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gasto-seven.vercel.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gasto-seven.vercel.app/es/"/>
+  </url>
+  <url>
+    <loc>https://gasto-seven.vercel.app/privacidade/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gasto-seven.vercel.app/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gasto-seven.vercel.app/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gasto-seven.vercel.app/es/privacidad/"/>
+  </url>
+  <url>
+    <loc>https://gasto-seven.vercel.app/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gasto-seven.vercel.app/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gasto-seven.vercel.app/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gasto-seven.vercel.app/es/privacidad/"/>
+  </url>
+  <url>
+    <loc>https://gasto-seven.vercel.app/es/privacidad/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gasto-seven.vercel.app/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gasto-seven.vercel.app/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gasto-seven.vercel.app/es/privacidad/"/>
+  </url>
+  <url>
+    <loc>https://gasto-seven.vercel.app/termos/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gasto-seven.vercel.app/termos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gasto-seven.vercel.app/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gasto-seven.vercel.app/es/terminos/"/>
+  </url>
+  <url>
+    <loc>https://gasto-seven.vercel.app/en/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gasto-seven.vercel.app/termos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gasto-seven.vercel.app/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gasto-seven.vercel.app/es/terminos/"/>
+  </url>
+  <url>
+    <loc>https://gasto-seven.vercel.app/es/terminos/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gasto-seven.vercel.app/termos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gasto-seven.vercel.app/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gasto-seven.vercel.app/es/terminos/"/>
+  </url>
+  <url>
+    <loc>https://gasto-seven.vercel.app/suporte/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gasto-seven.vercel.app/suporte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gasto-seven.vercel.app/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gasto-seven.vercel.app/es/soporte/"/>
+  </url>
+  <url>
+    <loc>https://gasto-seven.vercel.app/en/support/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gasto-seven.vercel.app/suporte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gasto-seven.vercel.app/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gasto-seven.vercel.app/es/soporte/"/>
+  </url>
+  <url>
+    <loc>https://gasto-seven.vercel.app/es/soporte/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gasto-seven.vercel.app/suporte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gasto-seven.vercel.app/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gasto-seven.vercel.app/es/soporte/"/>
+  </url>
+</urlset>

@@ -310,8 +310,8 @@ footer .velotti:hover img { opacity: 1; }
 
 /* aparecer ao rolar */
 @media (prefers-reduced-motion: no-preference) {
-  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s var(--g-ease), transform .6s var(--g-ease); }
-  .reveal.in { opacity: 1; transform: none; }
+  .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s var(--g-ease), transform .6s var(--g-ease); }
+  .js .reveal.in { opacity: 1; transform: none; }
 }
 
 /* perguntas */
